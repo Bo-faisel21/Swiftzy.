@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>المتجر</title>
+
+  <!-- خط كايرو -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- شريط علوي -->
+  <header class="navbar">
+    <div class="left-side">
+      <a class="nav-btn" id="btn-explain" role="button" tabindex="0">شرح</a>
+      <a class="nav-btn" id="btn-store" role="button" tabindex="0">المتجر</a>
+      <a class="discord-pill" href="https://discord.gg/SEP7Y5VGs9" target="_blank" rel="noopener">
+        <img src="discord-icon.png" alt="Discord" />
+        ادخل الديسكورد
+      </a>
+    </div>
+
+    <div class="right-side">
+      <img src="logo.png" class="logo" alt="Logo" />
+    </div>
+  </header>
+
+  <!-- غلاف خلفي زخرفي -->
+  <div class="bg-ornament"></div>
+
+  <!-- الحاوية الرئيسية -->
+  <main class="container">
+
+    <!-- قسم الشرح -->
+    <section id="section-explain" class="section active" aria-labelledby="explain-title">
+      <div class="hero">
+        <div class="hero-text">
+          <h1 id="explain-title">شرح المتجر</h1>
+          <p>
+            متجرنا متخصص في برمجة سيرفرات الديسكورد واللوقوهات والثمبنيلات.
+            للشراء: تفضل إلى سيرفر الديسكورد وافتح تكت.
+          </p>
+
+          <a class="cta" href="https://discord.gg/SEP7Y5VGs9" target="_blank" rel="noopener">
+            افتح تذكرة الآن
+          </a>
+        </div>
+        <div class="hero-media">
+          <img src="Swiftzy bnr .png" alt="صورة تعريفية" />
+        </div>
+      </div>
+    </section>
+
+    <!-- قسم المتجر -->
+    <section id="section-store" class="section" aria-labelledby="store-title">
+      <h2 id="store-title">المنتجات</h2>
+
+      <div class="product-list" id="product-list">
+        <!-- العناصر تُبنى تلقائياً من السكربت -->
+      </div>
+    </section>
+
+    <!-- قسم تفاصيل المنتج -->
+    <section id="product-detail" class="section" aria-live="polite">
+      <button id="back-to-store" class="back-button" aria-label="رجوع إلى المتجر">رجوع</button>
+
+      <div class="product-detail-card">
+        <div class="detail-media">
+          <img id="detail-image" src="" alt="صورة المنتج" />
+          <span id="detail-badge" class="badge"></span>
+        </div>
+
+        <div class="detail-info">
+          <h3 id="detail-title"></h3>
+          <p id="detail-description"></p>
+
+          <h4 id="examples-title">أمثلة</h4>
+          <div class="examples">
+            <img id="example1" src="" alt="مثال 1" />
+            <img id="example2" src="" alt="مثال 2" />
+          </div>
+
+          <a class="cta wide" href="https://discord.gg/t3NV2yPA8Q" target="_blank" rel="noopener">
+            اطلب هذا المنتج عبر الديسكورد
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <span>© Bo Faisel — جميع الحقوق محفوظة</span>
+  </footer>
+
+  <script src="script.js"></script>
+
+  
+
+</body>
+</html>
